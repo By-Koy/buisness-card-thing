@@ -1,0 +1,5 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+"D1, D2",0201,2,LED,
+"R1, R4",0201,2,47,
+"R2, R3",0201,2,47k,
+U1,NXP_SOT902-3_XQFN-8_1.6x1.6mm_P0.5mm,1,NT3H2111W0FHKH,C710403
